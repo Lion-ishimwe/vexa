@@ -615,3 +615,43 @@ ul { margin: 0; padding: 0; list-style: none; }
   .toolbar-r { width: 100%; }
   .toolbar-r .select { flex: 1; }
 }
+
+/* Holiday look (html.season is set in the browser between 15 December and 7 January) */
+.season-bar, .snow { display: none; }
+html.season .season-bar { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 9px 16px; background: #0f3b2c; color: #f3e3b3; font-size: 13px; text-align: center; border-bottom: 2px solid var(--gold); }
+.season-star { flex: none; width: 12px; height: 12px; background: var(--gold); clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%); }
+html.season .snow { display: block; position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.snow i { position: absolute; top: -16px; width: 6px; height: 6px; border-radius: 50%; background: #f3e3b3; opacity: .75; animation: vx-snow 14s linear infinite; }
+.snow i:nth-child(3n) { width: 9px; height: 9px; border-radius: 0; background: var(--gold); clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%); animation-duration: 18s; }
+.snow i:nth-child(4n) { width: 4px; height: 4px; opacity: .55; animation-duration: 11s; }
+.snow i:nth-child(1) { left: 0%; animation-delay: -0.0s; }
+.snow i:nth-child(2) { left: 37%; animation-delay: -1.9s; }
+.snow i:nth-child(3) { left: 74%; animation-delay: -3.8s; }
+.snow i:nth-child(4) { left: 11%; animation-delay: -5.7s; }
+.snow i:nth-child(5) { left: 48%; animation-delay: -7.6s; }
+.snow i:nth-child(6) { left: 85%; animation-delay: -9.5s; }
+.snow i:nth-child(7) { left: 22%; animation-delay: -11.4s; }
+.snow i:nth-child(8) { left: 59%; animation-delay: -13.3s; }
+.snow i:nth-child(9) { left: 96%; animation-delay: -1.2s; }
+.snow i:nth-child(10) { left: 33%; animation-delay: -3.1s; }
+.snow i:nth-child(11) { left: 70%; animation-delay: -5.0s; }
+.snow i:nth-child(12) { left: 7%; animation-delay: -6.9s; }
+.snow i:nth-child(13) { left: 44%; animation-delay: -8.8s; }
+.snow i:nth-child(14) { left: 81%; animation-delay: -10.7s; }
+.snow i:nth-child(15) { left: 18%; animation-delay: -12.6s; }
+.snow i:nth-child(16) { left: 55%; animation-delay: -0.5s; }
+.snow i:nth-child(17) { left: 92%; animation-delay: -2.4s; }
+.snow i:nth-child(18) { left: 29%; animation-delay: -4.3s; }
+.snow i:nth-child(19) { left: 66%; animation-delay: -6.2s; }
+.snow i:nth-child(20) { left: 3%; animation-delay: -8.1s; }
+.snow i:nth-child(21) { left: 40%; animation-delay: -10.0s; }
+.snow i:nth-child(22) { left: 77%; animation-delay: -11.9s; }
+.snow i:nth-child(23) { left: 14%; animation-delay: -13.8s; }
+.snow i:nth-child(24) { left: 51%; animation-delay: -1.7s; }
+.snow i:nth-child(25) { left: 88%; animation-delay: -3.6s; }
+.snow i:nth-child(26) { left: 25%; animation-delay: -5.5s; }
+.snow i:nth-child(27) { left: 62%; animation-delay: -7.4s; }
+.snow i:nth-child(28) { left: 99%; animation-delay: -9.3s; }
+@keyframes vx-snow { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(24px, 720px, 0); } }
+@media (prefers-reduced-motion: reduce) { .snow i { animation: none; top: auto; } .snow i:nth-child(odd) { top: 18%; } .snow i:nth-child(even) { top: 62%; } }
+@media (max-width: 640px) { html.season .season-bar { font-size: 12px; padding: 8px 12px; } .snow i:nth-child(n+15) { display: none; } }
