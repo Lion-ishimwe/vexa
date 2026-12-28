@@ -2779,11 +2779,12 @@
       "model": "H390",
       "category": "accessories",
       "aisle": "Audio",
-      "price": 50712,
+      "price": 72000,
       "desc": "USB wired headset with noise-cancelling microphone.",
       "img": "https://resource.logitech.com/content/dam/logitech/en/products/headsets/h390-usb-headset/gallery/h390-frontview-gallery-black.png",
       "imgSource": "https://www.logitech.com/en-us/shop/p/h390-usb-headset",
-      "sku": "VX-1196"
+      "sku": "VX-1196",
+      "priceLocked": true
     },
     {
       "slug": "logitech-wireless-keyboard-and-mouse-220",
