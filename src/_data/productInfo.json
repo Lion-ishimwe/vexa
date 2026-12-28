@@ -119,34 +119,6 @@
   "source": "https://store.ui.com",
   "confidence": "low"
  },
- "d-link-wi-fi-router": {
-  "summary": "A D-Link wireless router for homes and small offices: it connects to your internet line and shares it over Wi-Fi and wired Ethernet ports. Setup is done from a web browser or the D-Link app, depending on the model.",
-  "highlights": [
-   "Shares one internet connection with many devices",
-   "Wi-Fi plus wired Ethernet ports",
-   "Browser based setup",
-   "Suited to homes and small offices"
-  ],
-  "specs": [
-   [
-    "Brand",
-    "D-Link"
-   ],
-   [
-    "Type",
-    "Wi-Fi router"
-   ],
-   [
-    "Use",
-    "Home and small office"
-   ]
-  ],
-  "inBox": [],
-  "images": [],
-  "spin": [],
-  "source": "https://www.dlink.com",
-  "confidence": "low"
- },
  "d-link-4g-lte-dwr-1920-router": {
   "summary": "A D-Link 4G LTE router: insert a SIM card and it shares mobile internet over Wi-Fi and Ethernet. It is useful as a main connection where there is no fixed line, or as a backup when the main line goes down.",
   "highlights": [

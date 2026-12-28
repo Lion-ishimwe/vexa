@@ -1360,18 +1360,6 @@
       "sku": "VX-1077"
     },
     {
-      "slug": "d-link-wi-fi-router",
-      "title": "D-Link Wi-Fi Router",
-      "brand": "D-Link",
-      "model": "",
-      "category": "networking",
-      "aisle": "Routers & Switches",
-      "price": 65000,
-      "desc": "Wi-Fi router for homes and small offices.",
-      "img": "/assets/Product/D-link1.jpg",
-      "sku": "VX-1078"
-    },
-    {
       "slug": "d-link-4g-lte-dwr-1920-router",
       "title": "D-Link 4G LTE DWR-1920 Router",
       "brand": "D-Link",
@@ -7420,6 +7408,18 @@
       "img": ""
     },
     {
+      "slug": "hikvision-1800-mbps-wi-fi-6-ceiling-access-point",
+      "title": "Hikvision 1800 Mbps Wi-Fi 6 Ceiling Access Point (Smart Managed)",
+      "brand": "Hikvision",
+      "model": "",
+      "category": "networking",
+      "aisle": "Routers & Switches",
+      "price": 215000,
+      "img": "/assets/Product/new/hikvision-wifi6-ceiling-ap.jpg",
+      "sku": "VX-1625",
+      "desc": "Smart managed dual band Wi-Fi 6 ceiling access point (1800 Mbps) for offices, shops and homes, with automatic RF optimisation and free app management through Hik-Partner Pro."
+    },
+    {
       "slug": "hikvision-ds-d5019s0-1p0-18-5-inch-hd-borderless-monitor",
       "title": "Hikvision DS-D5019S0-1P0 18.5 inch HD Borderless Monitor",
       "brand": "Hikvision",
@@ -7984,6 +7984,7 @@
     }
   ],
   "removedTitles": [
-    "Light Wave Cat 6 UTP Cable Roll"
+    "Light Wave Cat 6 UTP Cable Roll",
+    "D-Link Wi-Fi Router"
   ]
 }
