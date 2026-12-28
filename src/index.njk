@@ -25,6 +25,32 @@ layout: base.njk
   </div>
 </section>
 
+{% set starlink = catalog.products | findBy("slug", "starlink-standard-kit") %}
+{% if starlink %}
+<section class="section" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="promo promo-starlink">
+      <div class="promo-copy">
+        <p class="eyebrow">New at VEXA</p>
+        <h2>Fast internet anywhere in Rwanda, even where fibre does not reach.</h2>
+        <p>The Starlink Standard Kit comes with the dish, the Wi-Fi router and the cable. We deliver it to your door and can set it up for you.</p>
+        <ul class="promo-list">
+          <li>{{ icon("check", "icon-sm") }} For homes, offices, farms and sites upcountry</li>
+          <li>{{ icon("check", "icon-sm") }} Online in minutes once the dish sees the sky</li>
+          <li>{{ icon("check", "icon-sm") }} We install it and connect your devices</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="/product/{{ starlink.slug }}/">Starlink Standard Kit · {{ starlink.price | rwf }}</a>
+          <a class="btn btn-ghost-light" href="https://wa.me/{{ site.whatsapp }}?text={{ ('Hello ' + site.name + ', I would like to know more about Starlink.') | urlencode }}" target="_blank" rel="noopener">Ask about Starlink</a>
+        </div>
+        <p class="promo-note">The Starlink subscription is paid separately to Starlink.</p>
+      </div>
+      <div class="promo-art"><img src="{{ starlink.img | imgsrc(800) }}" alt="{{ starlink.title }}" loading="lazy" referrerpolicy="no-referrer"></div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section">
   <div class="wrap">
     <div class="section-head">

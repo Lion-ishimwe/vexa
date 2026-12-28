@@ -7356,7 +7356,8 @@
       "img": "https://starlink.com/assets-new/images/specifications/Starlink_Standard4x_1000px.webp",
       "imgSource": "https://starlink.com/specifications/4",
       "sku": "VX-1608",
-      "priceLocked": true
+      "priceLocked": true,
+      "featured": true
     },
     {
       "slug": "cisco-catalyst-2960-x-48-port-gigabit-poe-switch",
