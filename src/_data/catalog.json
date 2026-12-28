@@ -5,7 +5,7 @@
       "name": "CCTV & Surveillance",
       "tagline": "Hikvision, EZVIZ and IMILAB cameras, kits, recorders and cabling.",
       "img": "/assets/Product/landing/CCTV1.jpg",
-      "count": 65,
+      "count": 72,
       "aisles": [
         "Cameras",
         "NVR & DVR",
@@ -20,7 +20,7 @@
       "name": "Laptops & Computing",
       "tagline": "Laptops, desktops, printers, monitors, memory and storage from HP, Lenovo, ASUS, Epson and MSI.",
       "img": "/assets/Product/landing/laptop1.jpeg",
-      "count": 109,
+      "count": 110,
       "aisles": [
         "Laptops",
         "Storage & Memory",
@@ -34,7 +34,7 @@
       "name": "Networking",
       "tagline": "Routers, access points, managed switches, racks and adapters.",
       "img": "/assets/Product/landing/unifi1.jpeg",
-      "count": 94,
+      "count": 97,
       "aisles": [
         "Routers & Switches",
         "Infrastructure",
@@ -83,7 +83,7 @@
       "name": "Accessories",
       "tagline": "Headsets, mice and keyboards, chargers, cables, TVs and office power.",
       "img": "/assets/Product/landing/mouse6.jpeg",
-      "count": 50,
+      "count": 52,
       "aisles": [
         "Mice & Adapters",
         "Cables & Chargers",
@@ -486,6 +486,66 @@
       "sku": "VX-1023"
     },
     {
+      "slug": "cofe-3mp-wi-fi-dome-camera-cf-w-dp04-3d",
+      "title": "COFE 3MP Wi-Fi Dome Camera (CF-W-DP04-3D)",
+      "brand": "COFE",
+      "model": "CF-W-DP04-3D",
+      "price": 70000,
+      "img": "/assets/Product/new/cofe-dome-cf-w-dp04-3d.jpg",
+      "desc": "3MP smart Wi-Fi dome camera with AI human detection, two way talk and alarm push notifications to your phone through the Cofe Online app.",
+      "sku": "VX-1612",
+      "category": "cctv",
+      "aisle": "Cameras"
+    },
+    {
+      "slug": "cofe-3mp-wi-fi-pan-tilt-camera-cf-w-ptc01-3d",
+      "title": "COFE 3MP Wi-Fi Pan Tilt Camera (CF-W-PTC01-3D)",
+      "brand": "COFE",
+      "model": "CF-W-PTC01-3D",
+      "price": 78000,
+      "img": "/assets/Product/new/cofe-pan-tilt-cf-w-ptc01-3d.jpg",
+      "desc": "3MP smart Wi-Fi pan tilt camera that turns to cover a whole area, with AI detection, H.265+ video, two way talk and alarm push notifications through the Cofe Online app.",
+      "sku": "VX-1613",
+      "category": "cctv",
+      "aisle": "Cameras"
+    },
+    {
+      "slug": "fosvision-dual-lens-wi-fi-pan-tilt-outdoor-camera",
+      "title": "Fosvision Dual-Lens Wi-Fi Pan Tilt Outdoor Camera",
+      "brand": "Fosvision",
+      "price": 90000,
+      "img": "/assets/Product/new/fosvision-dual-lens-pan-tilt.jpg",
+      "desc": "Smart outdoor pan tilt camera with two lenses, so you see a wide view and a close view at the same time, with phone viewing from anywhere.",
+      "sku": "VX-1614",
+      "category": "cctv",
+      "aisle": "Cameras",
+      "model": ""
+    },
+    {
+      "slug": "fosvision-2-lens-solar-camera",
+      "title": "Fosvision 2-Lens Solar Camera",
+      "brand": "Fosvision",
+      "price": 165000,
+      "img": "/assets/Product/new/fosvision-solar-2-lens.jpg",
+      "desc": "Two lens camera powered by its own solar panel and built in battery, with PIR motion detection, two way audio, alarm push and full colour night vision. No power cable needed.",
+      "sku": "VX-1615",
+      "category": "cctv",
+      "aisle": "Cameras",
+      "model": ""
+    },
+    {
+      "slug": "fosvision-4-lens-8mp-4g-solar-camera-aov",
+      "title": "Fosvision 4-Lens 8MP 4G Solar Camera (AOV)",
+      "brand": "Fosvision",
+      "price": 210000,
+      "img": "/assets/Product/new/fosvision-solar-4-lens-4g.jpg",
+      "desc": "Four lens 8MP solar camera with 4G, for sites without Wi-Fi or mains power. AOV (always on video) keeps recording 24 hours while the solar panel charges the battery.",
+      "sku": "VX-1616",
+      "category": "cctv",
+      "aisle": "Cameras",
+      "model": ""
+    },
+    {
       "slug": "hikvision-ds-7104ni-q1-4p-m-4-ch-mini-1u-4-poe-nvr",
       "title": "Hikvision DS-7104NI-Q1/4P/M 4-ch Mini 1U 4 PoE NVR",
       "brand": "Hikvision",
@@ -884,6 +944,30 @@
       "supplierKey": "hik:NKS424W03H",
       "imgSource": "https://www.hikvision.com/sg/products/IP-Products/KIT/Wi-Fi-KIT/nks424w03h/",
       "sku": "VX-1537"
+    },
+    {
+      "slug": "fosvision-4-channel-5mp-ip-camera-kit",
+      "title": "Fosvision 4-Channel 5MP IP Camera Kit, Colour Night Vision, Audio",
+      "brand": "Fosvision",
+      "price": 300000,
+      "desc": "IP camera kit with a 4 channel recorder and 5MP cameras that show colour at night and record sound.",
+      "sku": "VX-1617",
+      "category": "cctv",
+      "aisle": "Camera Kits",
+      "model": "",
+      "img": ""
+    },
+    {
+      "slug": "fosvision-8-channel-5mp-ip-camera-kit",
+      "title": "Fosvision 8-Channel 5MP IP Camera Kit, Colour Night Vision, Audio",
+      "brand": "Fosvision",
+      "price": 410000,
+      "desc": "IP camera kit with an 8 channel recorder and 5MP cameras that show colour at night and record sound.",
+      "sku": "VX-1618",
+      "category": "cctv",
+      "aisle": "Camera Kits",
+      "model": "",
+      "img": ""
     },
     {
       "slug": "coaxial-cable-20m",
@@ -3039,6 +3123,18 @@
       "sku": "VX-1221"
     },
     {
+      "slug": "xprinter-mini-thermal-receipt-printer",
+      "title": "Xprinter Mini Thermal Receipt Printer",
+      "brand": "Xprinter",
+      "price": 45000,
+      "desc": "Compact thermal receipt printer for shops, restaurants and offices. Prints receipts without ink.",
+      "sku": "VX-1621",
+      "category": "computers",
+      "aisle": "Printers & Ink",
+      "model": "",
+      "img": ""
+    },
+    {
       "slug": "hp-monitor-s3-pro-322pv-fhd-22",
       "title": "HP Monitor S3 Pro 322pv FHD 22\"",
       "brand": "HP",
@@ -3856,6 +3952,30 @@
       "img": "https://lightwaveglobal.com/media/catalog/product/s/5/s5000.webp",
       "imgSource": "https://lightwaveglobal.com/lightwave-smart-android-uhd-led-tv-lw-s5000-t2s2",
       "sku": "VX-1232"
+    },
+    {
+      "slug": "hdmi-wireless-extender-50m",
+      "title": "HDMI Wireless Extender, 50 m",
+      "brand": "",
+      "price": 125000,
+      "img": "/assets/Product/new/hdmi-wireless-50m.jpg",
+      "desc": "Wireless HDMI transmitter and receiver to send video from a laptop or decoder to a TV or projector up to 50 m away, without a cable.",
+      "sku": "VX-1622",
+      "category": "accessories",
+      "aisle": "TVs & Displays",
+      "model": ""
+    },
+    {
+      "slug": "lemorele-r1000-wireless-hdmi-extender-200m",
+      "title": "Lemorele R1000 Wireless HDMI Extender, 200 m",
+      "brand": "Lemorele",
+      "model": "R1000",
+      "price": 180000,
+      "img": "/assets/Product/new/lemorele-r1000.jpg",
+      "desc": "Wireless video extender that sends 1080p 60 Hz HDMI up to 200 m over 5 GHz Wi-Fi with about 50 ms latency.",
+      "sku": "VX-1623",
+      "category": "accessories",
+      "aisle": "TVs & Displays"
     },
     {
       "slug": "light-wave-ssd-case-01-sata-ssd-m-b-m-key-socket",
@@ -7242,11 +7362,12 @@
       "model": "",
       "category": "networking",
       "aisle": "Routers & Switches",
-      "price": 700000,
+      "price": 600000,
       "desc": "Satellite internet for homes and offices, including places fibre does not reach. The kit has the Starlink dish with kickstand, the Starlink router, a 15 m Starlink cable and the power supply. The Starlink subscription is paid separately.",
       "img": "https://starlink.com/assets-new/images/specifications/Starlink_Standard4x_1000px.webp",
       "imgSource": "https://starlink.com/specifications/4",
-      "sku": "VX-1608"
+      "sku": "VX-1608",
+      "priceLocked": true
     },
     {
       "slug": "cisco-catalyst-2960-x-48-port-gigabit-poe-switch",
@@ -7273,6 +7394,30 @@
       "sku": "VX-1610",
       "img": "https://www.cisco.com/c/dam/assets/support/product-images/series/switches-catalyst-9300-series-switches.jpg",
       "imgSource": "https://www.cisco.com/c/en/us/support/switches/catalyst-9300-series-switches/series.html"
+    },
+    {
+      "slug": "tp-link-omada-eap650-outdoor-ax3000-wi-fi-6-access-point",
+      "title": "TP-Link Omada EAP650-Outdoor AX3000 Wi-Fi 6 Access Point",
+      "brand": "TP-Link",
+      "model": "EAP650-Outdoor",
+      "price": 300000,
+      "img": "/assets/Product/new/tp-link-eap650-outdoor.jpg",
+      "desc": "AX3000 Wi-Fi 6 access point for indoor and outdoor use, waterproof and dustproof (IP67), with mesh and central management through Omada.",
+      "sku": "VX-1619",
+      "category": "networking",
+      "aisle": "Routers & Switches"
+    },
+    {
+      "slug": "starlink-gen-3-cable",
+      "title": "Starlink Gen 3 Cable",
+      "brand": "Starlink",
+      "price": null,
+      "desc": "Replacement or extension cable for the Starlink Standard (Gen 3) kit. Contact us for lengths and price.",
+      "sku": "VX-1620",
+      "category": "networking",
+      "aisle": "Routers & Switches",
+      "model": "",
+      "img": ""
     },
     {
       "slug": "hikvision-ds-d5019s0-1p0-18-5-inch-hd-borderless-monitor",
@@ -7606,6 +7751,18 @@
       "img": "",
       "supplierKey": "hik:LAS60-57CN-RJ45",
       "sku": "VX-1536"
+    },
+    {
+      "slug": "usb-to-console-cable-rj45",
+      "title": "USB to Console Cable (RJ45)",
+      "brand": "",
+      "model": "",
+      "category": "networking",
+      "aisle": "Adapters",
+      "price": 25000,
+      "img": "/assets/Product/new/usb-to-console-cable.jpg",
+      "sku": "VX-1624",
+      "desc": "Flat USB to RJ45 console cable for setting up and managing switches, routers and firewalls (Cisco and others) from a laptop."
     },
     {
       "slug": "online-ups-1kva-single-phase-mp-1k-s",
