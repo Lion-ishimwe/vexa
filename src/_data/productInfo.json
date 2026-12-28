@@ -34802,5 +34802,643 @@
   "spin": [],
   "source": "https://i.dell.com/sites/csdocuments/Product_Docs/en/dell_ultrasharp_34_curved_monitor_u3417w_product_spec_sheet.pdf",
   "confidence": "high"
+ },
+ "cofe-3mp-wi-fi-dome-camera-cf-w-dp04-3d": {
+  "summary": "The COFE CF-W-DP04-3D is a 3MP AI smart Wi-Fi dome camera for keeping an eye on a room, shop floor or entrance from your phone. It uses AI human detection to tell people apart from other movement and sends alarm push notifications through the Cofe Online app. Built in two way talk lets you hear and speak to whoever is in front of the camera.",
+  "highlights": [
+   "3MP smart Wi-Fi dome camera",
+   "AI human detection",
+   "Two way talk",
+   "Alarm push notifications to your phone",
+   "Live view through the Cofe Online app",
+   "Runs on a DC 12V power adapter, included"
+  ],
+  "specs": [
+   [
+    "Type",
+    "AI smart Wi-Fi dome camera"
+   ],
+   [
+    "Resolution",
+    "3MP"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi"
+   ],
+   [
+    "Smart detection",
+    "AI human detection"
+   ],
+   [
+    "Audio",
+    "Two way talk"
+   ],
+   [
+    "Alerts",
+    "Alarm push notifications"
+   ],
+   [
+    "App",
+    "Cofe Online"
+   ],
+   [
+    "Power",
+    "DC 12V"
+   ]
+  ],
+  "inBox": [
+   "Cofe camera",
+   "Power adapter",
+   "User manual"
+  ],
+  "images": [
+   "/assets/Product/new/cofe-dome-cf-w-dp04-3d-box.jpg"
+  ],
+  "spin": [],
+  "source": "https://www.cofesolutions.com/network-cameras/wifi-camera",
+  "confidence": "medium"
+ },
+ "cofe-3mp-wi-fi-pan-tilt-camera-cf-w-ptc01-3d": {
+  "summary": "The COFE CF-W-PTC01-3D is a 3MP AI smart Wi-Fi pan tilt camera that turns to cover a whole yard, shop or warehouse. It records with H.265+ compression, spots people with AI human detection and sends alarm push notifications to your phone through the Cofe Online app. Two way talk, night vision and memory card recording make it a complete camera on its own.",
+  "highlights": [
+   "3MP pan tilt camera that turns to cover a wide area",
+   "AI human detection with alarm push to your phone",
+   "Two way talk through a built in mic and speaker",
+   "H.265+ video compression saves storage",
+   "Night vision, with full colour mode, up to 30 m infrared",
+   "Records to a TF card up to 256GB or to cloud storage"
+  ],
+  "specs": [
+   [
+    "Type",
+    "AI smart Wi-Fi pan tilt camera"
+   ],
+   [
+    "Resolution",
+    "3MP"
+   ],
+   [
+    "Video compression",
+    "H.265+"
+   ],
+   [
+    "Wi-Fi",
+    "IEEE 802.11b/g/n, 2.4 GHz"
+   ],
+   [
+    "Night vision",
+    "Infrared up to 30 m, full colour night vision"
+   ],
+   [
+    "Smart features",
+    "AI human detection, voice alarm, dual light alert, alarm push"
+   ],
+   [
+    "Audio",
+    "Built in mic and speaker, two way talk"
+   ],
+   [
+    "Storage",
+    "TF card up to 256GB, cloud storage"
+   ],
+   [
+    "App",
+    "Cofe Online (Android and iOS)"
+   ],
+   [
+    "Power",
+    "DC 12V"
+   ],
+   [
+    "Operating temperature",
+    "-10°C to 70°C"
+   ],
+   [
+    "Housing",
+    "ABS plastic and metal, water resistant"
+   ]
+  ],
+  "inBox": [
+   "Cofe camera",
+   "Power adapter",
+   "User manual"
+  ],
+  "images": [
+   "https://www.cofesolutions.com/storage/product-images/01KCXS9Y2ZQEQF1W8DZ19D26Y1.jpeg",
+   "https://www.cofesolutions.com/storage/product-images/01KCXS9Y357PCYTH8X93PXM4ZW.jpeg",
+   "https://www.cofesolutions.com/storage/product-images/01KCXS9Y3715DAD60V3M9VK73W.jpeg",
+   "/assets/Product/new/cofe-pan-tilt-cf-w-ptc01-3d-box.jpg"
+  ],
+  "spin": [],
+  "source": "https://www.cofesolutions.com/product/cofe-cf-w-ptc01-1",
+  "confidence": "medium"
+ },
+ "fosvision-dual-lens-wi-fi-pan-tilt-outdoor-camera": {
+  "summary": "This Fosvision smart outdoor camera has two lenses on a pan tilt head, so you can watch a wide view and a close view at the same time. It connects over Wi-Fi and you control and view it from your phone wherever you are.",
+  "highlights": [
+   "Two lenses for a wide view and a close view together",
+   "Pan tilt head turns to follow the area you want to see",
+   "Built for outdoor use",
+   "Live view and control from a phone app"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Dual lens smart outdoor pan tilt camera"
+   ],
+   [
+    "Lenses",
+    "2"
+   ],
+   [
+    "Movement",
+    "Pan and tilt"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi"
+   ],
+   [
+    "Viewing",
+    "Phone app"
+   ],
+   [
+    "Use",
+    "Outdoor"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "low"
+ },
+ "fosvision-2-lens-solar-camera": {
+  "summary": "This Fosvision two lens camera powers itself with a solar panel and a built in battery, so it needs no power cable and suits gates, farms and building sites. PIR motion detection wakes it when someone comes near and sends an alarm push to your phone. It records HD video, shows full colour at night and lets you speak through two way audio.",
+  "highlights": [
+   "Solar powered with a built in battery, no power cable",
+   "Two lenses",
+   "PIR motion detection with alarm push",
+   "Full colour night vision",
+   "Two way audio",
+   "P2P connection and simple installation"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Two lens solar camera"
+   ],
+   [
+    "Power",
+    "Solar panel with built in battery"
+   ],
+   [
+    "Motion detection",
+    "PIR"
+   ],
+   [
+    "Video",
+    "HD"
+   ],
+   [
+    "Night vision",
+    "Full colour"
+   ],
+   [
+    "Audio",
+    "Two way"
+   ],
+   [
+    "Alerts",
+    "Alarm push"
+   ],
+   [
+    "Connection",
+    "P2P"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "low"
+ },
+ "fosvision-4-lens-8mp-4g-solar-camera-aov": {
+  "summary": "This Fosvision four lens camera brings 8MP Ultra HD video to places with no Wi-Fi or mains power, using a 4G connection and its own solar panel. AOV (always on video) lets it keep recording 24 hours a day, and it carries on recording while the solar panel charges it.",
+  "highlights": [
+   "Four lenses with 8MP Ultra HD video",
+   "4G connection, no Wi-Fi needed",
+   "Solar panel charging",
+   "AOV recording 24 hours a day",
+   "Keeps recording while it charges"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Four lens 4G solar camera"
+   ],
+   [
+    "Resolution",
+    "8MP Ultra HD"
+   ],
+   [
+    "Lenses",
+    "4"
+   ],
+   [
+    "Network",
+    "4G"
+   ],
+   [
+    "Recording",
+    "AOV (always on video), 24 hour"
+   ],
+   [
+    "Power",
+    "Solar panel charging, records while charging"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "low"
+ },
+ "fosvision-4-channel-5mp-ip-camera-kit": {
+  "summary": "This Fosvision IP camera kit pairs a 4 channel recorder with 5MP cameras, so you can cover up to 4 spots around a home, shop or compound. The cameras show colour at night and record sound as well as video, giving you clear evidence day and night.",
+  "highlights": [
+   "4 channel recorder",
+   "5MP IP cameras",
+   "Colour night vision",
+   "Audio recording",
+   "Complete kit for a ready made system"
+  ],
+  "specs": [
+   [
+    "Type",
+    "IP camera kit"
+   ],
+   [
+    "Recorder channels",
+    "4"
+   ],
+   [
+    "Camera resolution",
+    "5MP"
+   ],
+   [
+    "Night vision",
+    "Colour"
+   ],
+   [
+    "Audio",
+    "Yes, records sound"
+   ],
+   [
+    "System",
+    "IP"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "low"
+ },
+ "fosvision-8-channel-5mp-ip-camera-kit": {
+  "summary": "This Fosvision IP camera kit pairs a 8 channel recorder with 5MP cameras, so you can cover up to 8 spots around a home, shop or compound. The cameras show colour at night and record sound as well as video, giving you clear evidence day and night.",
+  "highlights": [
+   "8 channel recorder",
+   "5MP IP cameras",
+   "Colour night vision",
+   "Audio recording",
+   "Complete kit for a ready made system"
+  ],
+  "specs": [
+   [
+    "Type",
+    "IP camera kit"
+   ],
+   [
+    "Recorder channels",
+    "8"
+   ],
+   [
+    "Camera resolution",
+    "5MP"
+   ],
+   [
+    "Night vision",
+    "Colour"
+   ],
+   [
+    "Audio",
+    "Yes, records sound"
+   ],
+   [
+    "System",
+    "IP"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "low"
+ },
+ "xprinter-mini-thermal-receipt-printer": {
+  "summary": "A compact Xprinter thermal printer for 58 mm receipt paper, made for shops, restaurants and offices. Thermal printing uses heat sensitive paper, so there is no ink, toner or ribbon to buy. Its small size fits easily on a busy counter.",
+  "highlights": [
+   "Compact size for small counters",
+   "Prints on 58 mm thermal receipt paper",
+   "No ink, toner or ribbon needed",
+   "Suits shops, restaurants and offices"
+  ],
+  "specs": [
+   [
+    "Brand",
+    "Xprinter"
+   ],
+   [
+    "Type",
+    "Thermal receipt printer"
+   ],
+   [
+    "Paper width",
+    "58 mm"
+   ],
+   [
+    "Print method",
+    "Direct thermal"
+   ],
+   [
+    "Consumables",
+    "Thermal paper rolls only, no ink"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "medium"
+ },
+ "hdmi-wireless-extender-50m": {
+  "summary": "A wireless HDMI transmitter and receiver pair that sends picture and sound from a laptop, decoder or camera to a TV or projector without a long cable. Plug the transmitter into the source and the receiver into the screen, and they connect to each other on their own. It is rated for up to 50 m, which suits meeting rooms, classrooms, churches and events.",
+  "highlights": [
+   "Sends HDMI video and audio without a cable",
+   "Rated range up to 50 m",
+   "Transmitter and receiver pair up on their own",
+   "Works with laptops, decoders, cameras and game consoles",
+   "Good for TVs and projectors in meeting rooms and halls"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Wireless HDMI transmitter and receiver kit"
+   ],
+   [
+    "Rated range",
+    "Up to 50 m"
+   ],
+   [
+    "Input",
+    "HDMI (transmitter)"
+   ],
+   [
+    "Output",
+    "HDMI (receiver)"
+   ],
+   [
+    "Signal",
+    "Video and audio"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "medium"
+ },
+ "lemorele-r1000-wireless-hdmi-extender-200m": {
+  "summary": "The Lemorele R1000 is a wireless video extender that sends 1080p 60 Hz HDMI from a camera, laptop or decoder to a screen up to 200 m away. A pair of HDMI transmitter and receiver sticks links over 5 GHz Wi-Fi with about 50 ms latency, so it is quick to set up for events, live production and presentations.",
+  "highlights": [
+   "Range up to 200 m",
+   "1080p at 60 Hz",
+   "5 GHz Wi-Fi link",
+   "About 50 ms latency",
+   "Pair of HDMI transmitter and receiver sticks"
+  ],
+  "specs": [
+   [
+    "Model",
+    "Lemorele R1000"
+   ],
+   [
+    "Type",
+    "Wireless HDMI video extender"
+   ],
+   [
+    "Maximum range",
+    "200 m"
+   ],
+   [
+    "Wireless",
+    "5 GHz Wi-Fi"
+   ],
+   [
+    "Latency",
+    "50 ms"
+   ],
+   [
+    "Video",
+    "1080p 60 Hz"
+   ],
+   [
+    "Units",
+    "HDMI transmitter and receiver stick pair"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "medium"
+ },
+ "tp-link-omada-eap650-outdoor-ax3000-wi-fi-6-access-point": {
+  "summary": "The TP-Link Omada EAP650-Outdoor is an AX3000 Wi-Fi 6 access point built for indoor and outdoor spaces such as gardens, car parks, hotels and campuses. It delivers dual band speeds of up to 3 Gbps, reaches long range with high power amplifiers and sits in an IP68 weatherproof enclosure. It runs on PoE, supports Omada Mesh and seamless roaming, and can be managed locally or from the cloud with the Omada app or controller.",
+  "highlights": [
+   "AX3000 Wi-Fi 6: 2402 Mbps on 5 GHz plus 574 Mbps on 2.4 GHz",
+   "IP68 weatherproof enclosure for outdoor use",
+   "Powered by 802.3at PoE+ or the included passive PoE adapter",
+   "250+ concurrent clients with OFDMA and MU-MIMO",
+   "Omada Mesh, seamless roaming and band steering",
+   "Central management from the Omada app, cloud or controller"
+  ],
+  "specs": [
+   [
+    "Wi-Fi standard",
+    "Wi-Fi 6, IEEE 802.11ax/ac/n/g/b/a"
+   ],
+   [
+    "Speed",
+    "5 GHz: 2402 Mbps, 2.4 GHz: 574 Mbps"
+   ],
+   [
+    "Channel width",
+    "Up to 160 MHz on 5 GHz"
+   ],
+   [
+    "Antennas",
+    "2.4 GHz: 2× 4 dBi, 5 GHz: 2× 5 dBi"
+   ],
+   [
+    "Port",
+    "1× Gigabit Ethernet (RJ-45)"
+   ],
+   [
+    "Power",
+    "802.3at PoE or 48V passive PoE (adapter included)"
+   ],
+   [
+    "Max power consumption",
+    "12.5 W (EU), 14.7 W (US)"
+   ],
+   [
+    "Concurrent clients",
+    "250+"
+   ],
+   [
+    "SSIDs",
+    "Up to 16 (8 per band)"
+   ],
+   [
+    "Security",
+    "WPA3, WPA2, captive portal, 802.1X, rogue AP detection"
+   ],
+   [
+    "Weatherproofing",
+    "IP68"
+   ],
+   [
+    "Dimensions",
+    "106.5 × 57 × 281 mm (without antenna and mounting kit)"
+   ],
+   [
+    "Mounting",
+    "Pole or wall (kits included)"
+   ],
+   [
+    "Operating temperature",
+    "-30°C to 70°C"
+   ],
+   [
+    "Management",
+    "Omada app, Omada cloud, hardware or software controller"
+   ]
+  ],
+  "inBox": [
+   "Access point EAP650-Outdoor",
+   "Passive PoE adapter",
+   "Power cord",
+   "Mounting kits",
+   "Installation guide",
+   "Waterproof kit"
+  ],
+  "images": [
+   "https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_01_large_20260921015003p.jpg",
+   "https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_02_large_20260831074319z.jpg",
+   "https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_03_large_20260831074329c.jpg",
+   "https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_04_large_20260831074337c.jpg"
+  ],
+  "spin": [],
+  "source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-outdoor/",
+  "confidence": "high"
+ },
+ "starlink-gen-3-cable": {
+  "summary": "This is the official Starlink cable that links the Starlink Standard dish to its router, used to replace a damaged cable or to reach further than the one in the kit. Starlink offers it in two lengths: 15 m, the same as the kit cable, and 45 m for installs where the dish sits further from the router. Lengths and price are on request.",
+  "highlights": [
+   "Official Starlink replacement cable for the Standard kit",
+   "Offered in 15 m and 45 m lengths",
+   "15 m matches the cable supplied in the kit",
+   "45 m gives extra reach between dish and router",
+   "Shielded cable with Starlink's own connectors"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Starlink cable (dish to router)"
+   ],
+   [
+    "Lengths offered",
+    "15 m (49.2 ft) or 45 m (147.6 ft)"
+   ],
+   [
+    "Compatibility",
+    "Starlink Standard kit (listed by Starlink as Standard 4 and Standard 4 X)"
+   ],
+   [
+    "Connector size",
+    "13.1 × 34.9 mm"
+   ],
+   [
+    "Package weight",
+    "15 m: 1 kg, 45 m: 2.9 kg"
+   ],
+   [
+    "Package size",
+    "15 m: 135 × 50 × 360 mm, 45 m: 89 × 311 × 324 mm"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "https://starlink.com/public-files/accessories_guide_standard.pdf",
+  "confidence": "medium"
+ },
+ "usb-to-console-cable-rj45": {
+  "summary": "A flat USB to RJ45 console cable for setting up and managing switches, routers and firewalls from a laptop. It plugs into a USB port on your computer and into the RJ45 console port on the device, giving you a serial terminal session without needing an old style serial port. It works with Cisco and many other brands that use an RJ45 console port.",
+  "highlights": [
+   "USB on one end, RJ45 console plug on the other",
+   "Gives a serial terminal session from any laptop with USB",
+   "Works with Cisco and other network gear that uses an RJ45 console port",
+   "Flat cable that coils neatly in a laptop bag",
+   "Use with PuTTY, Tera Term, SecureCRT or a similar terminal program"
+  ],
+  "specs": [
+   [
+    "Type",
+    "USB to RJ45 console (rollover) cable"
+   ],
+   [
+    "Connector 1",
+    "USB Type A"
+   ],
+   [
+    "Connector 2",
+    "RJ45 (8P8C) console plug"
+   ],
+   [
+    "Interface",
+    "USB to RS232 serial, rollover wiring"
+   ],
+   [
+    "Chipset",
+    "Typically FTDI or similar USB serial chip"
+   ],
+   [
+    "Common settings",
+    "9600 baud, 8 data bits, no parity, 1 stop bit (Cisco default)"
+   ],
+   [
+    "Cable style",
+    "Flat"
+   ]
+  ],
+  "inBox": [],
+  "images": [],
+  "spin": [],
+  "source": "",
+  "confidence": "medium"
  }
 }
