@@ -618,40 +618,42 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Holiday look (html.season is set in the browser between 15 December and 7 January) */
 .season-bar, .snow { display: none; }
-html.season .season-bar { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 9px 16px; background: #0f3b2c; color: #f3e3b3; font-size: 13px; text-align: center; border-bottom: 2px solid var(--gold); }
-.season-star { flex: none; width: 12px; height: 12px; background: var(--gold); clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%); }
-html.season .snow { display: block; position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
-.snow i { position: absolute; top: -16px; width: 6px; height: 6px; border-radius: 50%; background: #f3e3b3; opacity: .75; animation: vx-snow 14s linear infinite; }
-.snow i:nth-child(3n) { width: 9px; height: 9px; border-radius: 0; background: var(--gold); clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%); animation-duration: 18s; }
-.snow i:nth-child(4n) { width: 4px; height: 4px; opacity: .55; animation-duration: 11s; }
-.snow i:nth-child(1) { left: 0%; animation-delay: -0.0s; }
-.snow i:nth-child(2) { left: 37%; animation-delay: -1.9s; }
-.snow i:nth-child(3) { left: 74%; animation-delay: -3.8s; }
-.snow i:nth-child(4) { left: 11%; animation-delay: -5.7s; }
-.snow i:nth-child(5) { left: 48%; animation-delay: -7.6s; }
-.snow i:nth-child(6) { left: 85%; animation-delay: -9.5s; }
-.snow i:nth-child(7) { left: 22%; animation-delay: -11.4s; }
-.snow i:nth-child(8) { left: 59%; animation-delay: -13.3s; }
-.snow i:nth-child(9) { left: 96%; animation-delay: -1.2s; }
-.snow i:nth-child(10) { left: 33%; animation-delay: -3.1s; }
-.snow i:nth-child(11) { left: 70%; animation-delay: -5.0s; }
-.snow i:nth-child(12) { left: 7%; animation-delay: -6.9s; }
-.snow i:nth-child(13) { left: 44%; animation-delay: -8.8s; }
-.snow i:nth-child(14) { left: 81%; animation-delay: -10.7s; }
-.snow i:nth-child(15) { left: 18%; animation-delay: -12.6s; }
-.snow i:nth-child(16) { left: 55%; animation-delay: -0.5s; }
-.snow i:nth-child(17) { left: 92%; animation-delay: -2.4s; }
-.snow i:nth-child(18) { left: 29%; animation-delay: -4.3s; }
-.snow i:nth-child(19) { left: 66%; animation-delay: -6.2s; }
-.snow i:nth-child(20) { left: 3%; animation-delay: -8.1s; }
-.snow i:nth-child(21) { left: 40%; animation-delay: -10.0s; }
-.snow i:nth-child(22) { left: 77%; animation-delay: -11.9s; }
-.snow i:nth-child(23) { left: 14%; animation-delay: -13.8s; }
-.snow i:nth-child(24) { left: 51%; animation-delay: -1.7s; }
-.snow i:nth-child(25) { left: 88%; animation-delay: -3.6s; }
-.snow i:nth-child(26) { left: 25%; animation-delay: -5.5s; }
-.snow i:nth-child(27) { left: 62%; animation-delay: -7.4s; }
-.snow i:nth-child(28) { left: 99%; animation-delay: -9.3s; }
-@keyframes vx-snow { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(24px, 720px, 0); } }
-@media (prefers-reduced-motion: reduce) { .snow i { animation: none; top: auto; } .snow i:nth-child(odd) { top: 18%; } .snow i:nth-child(even) { top: 62%; } }
-@media (max-width: 640px) { html.season .season-bar { font-size: 12px; padding: 8px 12px; } .snow i:nth-child(n+15) { display: none; } }
+html.season .season-bar { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 10px 16px; background: #c8102e; color: #fff; font-size: 14px; font-weight: 600; text-align: center; border-bottom: 3px solid #f3e3b3; }
+.season-star { flex: none; width: 16px; height: 16px; background: #fff; clip-path: polygon(50% 0, 58% 30%, 85% 15%, 70% 42%, 100% 50%, 70% 58%, 85% 85%, 58% 70%, 50% 100%, 42% 70%, 15% 85%, 30% 58%, 0 50%, 30% 42%, 15% 15%, 42% 30%); }
+html.season .snow { display: block; position: fixed; inset: 0; z-index: 60; pointer-events: none; overflow: hidden; }
+.snow i { position: absolute; top: -24px; width: 14px; height: 14px; background: #e0182f; clip-path: polygon(50% 0, 58% 30%, 85% 15%, 70% 42%, 100% 50%, 70% 58%, 85% 85%, 58% 70%, 50% 100%, 42% 70%, 15% 85%, 30% 58%, 0 50%, 30% 42%, 15% 15%, 42% 30%); opacity: .9; animation: vx-snow 12s linear infinite; }
+.snow i:nth-child(2n) { background: #fff; width: 10px; height: 10px; box-shadow: 0 0 0 1px rgba(200,16,46,.4); animation-duration: 15s; }
+.snow i:nth-child(3n) { width: 20px; height: 20px; animation-duration: 17s; }
+.snow i:nth-child(5n) { width: 8px; height: 8px; border-radius: 50%; clip-path: none; animation-duration: 10s; }
+.snow i:nth-child(2n):nth-child(5n) { background: #fff; outline: 1px solid rgba(200,16,46,.5); }
+.snow i:nth-child(1) { left: 5%; animation-delay: -0.0s; }
+.snow i:nth-child(2) { left: 42%; animation-delay: -1.7s; }
+.snow i:nth-child(3) { left: 79%; animation-delay: -3.4s; }
+.snow i:nth-child(4) { left: 16%; animation-delay: -5.1s; }
+.snow i:nth-child(5) { left: 53%; animation-delay: -6.8s; }
+.snow i:nth-child(6) { left: 90%; animation-delay: -8.5s; }
+.snow i:nth-child(7) { left: 27%; animation-delay: -10.2s; }
+.snow i:nth-child(8) { left: 64%; animation-delay: -11.9s; }
+.snow i:nth-child(9) { left: 1%; animation-delay: -13.6s; }
+.snow i:nth-child(10) { left: 38%; animation-delay: -0.3s; }
+.snow i:nth-child(11) { left: 75%; animation-delay: -2.0s; }
+.snow i:nth-child(12) { left: 12%; animation-delay: -3.7s; }
+.snow i:nth-child(13) { left: 49%; animation-delay: -5.4s; }
+.snow i:nth-child(14) { left: 86%; animation-delay: -7.1s; }
+.snow i:nth-child(15) { left: 23%; animation-delay: -8.8s; }
+.snow i:nth-child(16) { left: 60%; animation-delay: -10.5s; }
+.snow i:nth-child(17) { left: 97%; animation-delay: -12.2s; }
+.snow i:nth-child(18) { left: 34%; animation-delay: -13.9s; }
+.snow i:nth-child(19) { left: 71%; animation-delay: -0.6s; }
+.snow i:nth-child(20) { left: 8%; animation-delay: -2.3s; }
+.snow i:nth-child(21) { left: 45%; animation-delay: -4.0s; }
+.snow i:nth-child(22) { left: 82%; animation-delay: -5.7s; }
+.snow i:nth-child(23) { left: 19%; animation-delay: -7.4s; }
+.snow i:nth-child(24) { left: 56%; animation-delay: -9.1s; }
+.snow i:nth-child(25) { left: 93%; animation-delay: -10.8s; }
+.snow i:nth-child(26) { left: 30%; animation-delay: -12.5s; }
+.snow i:nth-child(27) { left: 67%; animation-delay: -14.2s; }
+.snow i:nth-child(28) { left: 4%; animation-delay: -0.9s; }
+@keyframes vx-snow { 0% { transform: translate3d(0, 0, 0) rotate(0deg); } 50% { transform: translate3d(18px, 52vh, 0) rotate(180deg); } 100% { transform: translate3d(-10px, 105vh, 0) rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { html.season .snow { display: none; } }
+@media (max-width: 640px) { html.season .season-bar { font-size: 12.5px; padding: 8px 12px; } .snow i:nth-child(n+17) { display: none; } }
