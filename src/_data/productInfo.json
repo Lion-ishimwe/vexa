@@ -35440,5 +35440,90 @@
   "spin": [],
   "source": "",
   "confidence": "medium"
+ },
+ "hikvision-1800-mbps-wi-fi-6-ceiling-access-point": {
+  "summary": "The Hikvision DS-3WAP622G-SI is a smart managed Wi-Fi 6 ceiling access point that gives offices, shops, hotels and homes fast, steady wireless coverage. Its dual band radios reach a combined 1775 Mbps (574 Mbps on 2.4 GHz plus 1201 Mbps on 5 GHz) and it handles more than 100 devices at once. Auto RF optimisation tunes the signal for you, fast roaming keeps people connected as they move, and the network can be managed for free through the Hik-Partner Pro app.",
+  "highlights": [
+   "Wi-Fi 6 dual band, 1775 Mbps combined (sold as 1800 Mbps)",
+   "100+ concurrent users, up to 256 clients",
+   "Auto RF optimisation and intelligent fast roaming",
+   "Free app management through Hik-Partner Pro",
+   "Powered by PoE (802.3af/at) or a 12 V DC adapter",
+   "Slim round design for ceiling, wall or desk"
+  ],
+  "specs": [
+   [
+    "Model",
+    "DS-3WAP622G-SI"
+   ],
+   [
+    "Wi-Fi standard",
+    "Wi-Fi 6 (802.11ax), dual band"
+   ],
+   [
+    "Wi-Fi speed",
+    "2.4 GHz: 574 Mbps, 5 GHz: 1201 Mbps"
+   ],
+   [
+    "Spatial streams",
+    "2 × 2 MU-MIMO on each band"
+   ],
+   [
+    "Channel width",
+    "2.4 GHz: 20/40 MHz, 5 GHz: 20/40/80 MHz"
+   ],
+   [
+    "Antennas",
+    "Built in omnidirectional, 2.4 GHz: 3 dBi, 5 GHz: 4 dBi"
+   ],
+   [
+    "Clients",
+    "Up to 256, 100 recommended"
+   ],
+   [
+    "SSIDs",
+    "Up to 8"
+   ],
+   [
+    "Port",
+    "1 × Gigabit RJ45 uplink with PoE input"
+   ],
+   [
+    "Power",
+    "IEEE 802.3af/at PoE or 12 V DC 1.5 A"
+   ],
+   [
+    "Power consumption",
+    "Max. 11.35 W"
+   ],
+   [
+    "Dimensions",
+    "220 × 220 × 39 mm"
+   ],
+   [
+    "Weight",
+    "0.4 kg"
+   ],
+   [
+    "Mounting",
+    "Ceiling, wall or desk"
+   ],
+   [
+    "Operating temperature",
+    "0°C to 40°C"
+   ]
+  ],
+  "inBox": [
+   "1800M access point",
+   "Screw pack",
+   "Quick start guide",
+   "Regulatory compliance and safety information"
+  ],
+  "images": [
+   "https://assets.hikvision.com/prd/normal/all/image/m000113053/%E4%BF%AF%E8%A7%86%E5%9B%BE.png.thumb.1280.1280.png"
+  ],
+  "spin": [],
+  "source": "https://www.hikvision.com/en/products/transmission/wireless-access-point/celling-ap/ds-3wap622g-si/",
+  "confidence": "high"
  }
 }

@@ -34,6 +34,7 @@
 
 [images]
   remote_images = [
+    'https:///.*',
     'https://assets\.hikvision\.com/.*',
     'https://assets\.legrand\.com/.*',
     'https://assets2\.jabra\.com/.*',
