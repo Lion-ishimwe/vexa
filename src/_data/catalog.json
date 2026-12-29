@@ -2452,10 +2452,11 @@
       "model": "",
       "category": "accessories",
       "aisle": "Mice & Adapters",
-      "price": 6000,
+      "price": 17500,
       "desc": "Connects an HDMI laptop to a VGA screen or projector.",
       "img": "/assets/Product/landing/VGA to HDMI.jpeg",
-      "sku": "VX-1169"
+      "sku": "VX-1169",
+      "priceLocked": true
     },
     {
       "slug": "hdmi-2m",
